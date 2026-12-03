@@ -23,7 +23,7 @@ jobs:
         restore-keys: |
           ${{ runner.os }}-gem-
     - name: Set up Ruby
-      uses: ruby/setup-ruby@7f797815d8adceb1c412e7abefdd1ab4abc47a5f
+      uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f
       with:
         bundler-cache: true
     - name: Install dependencies
